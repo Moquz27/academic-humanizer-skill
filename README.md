@@ -91,7 +91,7 @@ powershell -ExecutionPolicy Bypass -File .\scripts\audit_academic_prose.ps1 `
 ### Sample Output
 ```text
 === ACADEMIC PROSE AUDIT: examples/clean_sample.txt ===
-Words: 2253 | Chars: 14979 | Paragraphs: 7 | Sentences: 60 (mean=37.5w, SD=11.4w, CV=0.30)
+Words: 1940 | Chars: 12840 | Paragraphs: 6 | Sentences: 52 (mean=37.3w, SD=11.2w, CV=0.30)
 Clause semicolons: 3 | Prose colons: 0 | Participial tails: 2
 AUDIT PASSED (0 errors).
 ```

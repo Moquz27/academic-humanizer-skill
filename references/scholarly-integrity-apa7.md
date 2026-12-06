@@ -37,11 +37,11 @@ Rewriting prose for natural flow must **never** introduce citation fabrications,
   - Inside parentheses: `(Caplan & Schooler, 2007; Meyer et al., 2018)` — use `&`, and order multiple works **strictly alphabetically** by first author's surname, separated by semicolons.
   - In narrative prose: `Caplan and Schooler (2007)` — spell out `and`.
 - **`et al.` Rule (3+ Authors)**:
-  - Cite 3 or more authors as `FirstAuthor et al.` from the **very first citation** onward in APA 7th (`Kim et al., 2016`).
+  - Cite 3 or more authors as `FirstAuthor et al.` from the **very first citation** onward in APA 7th (`Choudhury et al., 2021`).
 - **Direct Quotations & Page Locators**:
-  - Every verbatim quote must carry an exact page number (`p. 135`), page range (`pp. 135–136` with an en-dash), or paragraph number (`para. 4`) for unpaginated web sources. Never invent `"p. online"`.
+  - Every verbatim quote must carry an exact page number (`p. 168`), page range (`pp. 214–215` with an en-dash), or paragraph number (`para. 4`) for unpaginated web sources. Never invent `"p. online"`.
 - **Classical & Religious Works (APA 7th Sec. 8.28 & 9.42)**:
-  - Spell out book names in full inside in-text citations rather than abbreviating (`(English Standard Version Bible, 2001/2025, Ecclesiastes 1:2)`, `(Aristotle, trans. 1999, Nicomachean Ethics 1.7)`), and include the corresponding edition entry in `References` (`Original work published YYYY`).
+  - Spell out book names in full inside in-text citations rather than abbreviating (`(King James Bible, 1769/2017, Proverbs 16:18)`, `(Aristotle, trans. 1999, Nicomachean Ethics 1.7)`), and include the corresponding edition entry in `References` (`Original work published YYYY`).
 - **Advance Online & In-Press Works**:
   - Use `(Author & Author, in press)` consistently in text and `Advance online publication. https://doi.org/...` for online-first journal articles lacking volume/issue numbers.
 

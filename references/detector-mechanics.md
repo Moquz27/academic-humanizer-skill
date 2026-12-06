@@ -81,7 +81,7 @@ Dedicated AI-vocabulary sub-scanners strip common stopwords (`not`, `a`, `an`, `
 ## 6. Tokenizer Sentence-Boundary Splits
 
 Automated sentence splitters frequently break a single grammatical sentence into two fragments when encountering period-terminated abbreviations followed by a space and opening parenthesis or capital letter:
-- `Kim et al. (2016) conducted...` $\to$ Fragment A: `"Kim et al."` + Fragment B: `"(2016) conducted..."`
-- `...computers (26%; Smith, 2018, pp. 135–136).` $\to$ splits at `pp.` into `"135–136)."`
+- `Patel et al. (2021) conducted...` $\to$ Fragment A: `"Patel et al."` + Fragment B: `"(2021) conducted..."`
+- `...commuters (34%; Cervero, 2013, pp. 214–215).` $\to$ splits at `pp.` into `"214–215)."`
 
 When an abbreviation fragment lands inside a high-probability window, it inflates raw segment counts. Keep citations accurate to style rules, and avoid stacking multiple mid-sentence `et al. (Year)` splits inside short 5–6 sentence conclusions.
