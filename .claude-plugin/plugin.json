@@ -1,0 +1,9 @@
+{
+  "name": "academic-humanizer-skill",
+  "version": "1.0.0",
+  "description": "Precision workflow, reference guides, and CLI linters for rewriting academic prose with natural scholarly voice, strict APA/rubric integrity, zero Mixed-class topology, and controlled highlight distribution.",
+  "license": "MIT",
+  "skills": [
+    "./SKILL.md"
+  ]
+}
